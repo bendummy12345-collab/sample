@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IT Fresher Portfolio</title>
+  <style>
+    /* Basic Page Styling */
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f4f6f9;
+      color: #333333;
+      margin: 0;
+      padding: 0;
+      line-height: 1.6;
+    }
+
+    /* Top Navigation Bar */
+    header {
+      background-color: #1e293b;
+      color: #ffffff;
+      padding: 20px;
+      text-align: center;
+    }
+
+    nav a {
+      color: #38bdf8;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main Content Container */
+    .container {
+      max-width: 800px;
+      margin: 30px auto;
+      background: #ffffff;
+      padding: 25px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #0f172a;
+      border-bottom: 2px solid #e2e8f0;
+      padding-bottom: 5px;
+    }
+
+    /* Skills Table */
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #cbd5e1;
+      padding: 10px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f1f5f9;
+    }
+
+    /* Contact Form */
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0 15px 0;
+      border: 1px solid #cbd5e1;
+      border-radius: 4px;
+      box-sizing: border-box;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      padding: 10px 18px;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    footer {
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ben's IT Developer Journey</h1>
+    <p>Aspiring Software Developer | Learning HTML, CSS & Git</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#goals">Goals</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <div class="container">
+    
+    <!-- About Section -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>Hello! I am an IT fresher building my foundation in web development and programming. This page is my first hands-on practice project hosted on GitHub.</p>
+    </section>
+
+    <!-- Skills Table Section -->
+    <section id="skills">
+      <h2>Current Learning Tracker</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Topic</th>
+            <th>Category</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5 Structure</td>
+            <td>Frontend</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <td>CSS Styling</td>
+            <td>Design</td>
+            <td>In Progress</td>
+          </tr>
+          <tr>
+            <td>Git & GitHub</td>
+            <td>Version Control</td>
+            <td>Started</td>
+          </tr>
+          <tr>
+            <td>Python Basics</td>
+            <td>Programming</td>
+            <td>Up Next</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Unordered List Section -->
+    <section id="goals">
+      <h2>My 30-Day Coding Goals</h2>
+      <ul>
+        <li>Type and understand every line of an HTML page without copying.</li>
+        <li>Learn how CSS controls colors, spacing, and alignment.</li>
+        <li>Build a simple calculator using JavaScript or Python.</li>
+        <li>Push at least 5 practice files to my GitHub repository.</li>
+      </ul>
+    </section>
+
+    <!-- Interactive Form Section -->
+    <section id="contact">
+      <h2>Send a Test Message</h2>
+      <form onsubmit="showMessage(event)">
+        <label for="username">Your Name:</label>
+        <input type="text" id="username" placeholder="Enter your name" required>
+
+        <label for="notes">Practice Notes:</label>
+        <textarea id="notes" rows="3" placeholder="Write a quick note..."></textarea>
+
+        <button type="submit">Test Button</button>
+      </form>
+      <p id="output" style="color: green; font-weight: bold;"></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 Built from scratch while learning to code.</p>
+  </footer>
+
+  <!-- Simple JavaScript for the button -->
+  <script>
+    function showMessage(event) {
+      event.preventDefault();
+      const name = document.getElementById("username").value;
+      document.getElementById("output").innerText = "Nice job, " + name + "! Your button and JavaScript work.";
+    }
+  </script>
+
+</body>
+</html>
